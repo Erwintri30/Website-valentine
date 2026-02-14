@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+
+    <!-- Background Hearts -->
+    <div class="hearts"></div>
+
+    <!-- PAGE 1 -->
+    <section class="page active" id="page1">
+
+        <h1>Happy Valentine 💖</h1>
+
+        <div class="carousel">
+
+    <div class="slide active">
+        <img src="images/foto1.jpg">
+    </div>
+
+    <div class="slide next">
+        <img src="images/foto2.jpg">
+    </div>
+
+    <div class="slide prev">
+        <img src="images/foto3.jpg">
+    </div>
+
+</div>
+
+        <p class="text">
+            Buat Mantan Kandung luv uuu💖
+        </p>
+
+        <button onclick="nextPage()">Lanjut ➜</button>
+
+    </section>
+
+
+    <!-- PAGE 2 -->
+  <section class="page" id="page2">
+
+    <h1>tadaaaaa 💐</h1>
+
+    <div class="floating-flowers">
+        <img src="images/bunga1.jpg" class="f1">
+        <img src="images/bunga2.jpg" class="f2">
+        <img src="images/bunga3.jpg" class="f3">
+        <img src="images/bunga4.jpg" class="f4">
+        <img src="images/bunga7.jpg" class="f5">
+        <img src="images/bunga6.jpg" class="f6">
+    </div>
+
+    <div class="flower-main">
+        <img src="images/bunga.jpg">
+    </div>
+
+    <p class="text">Thanks</p>
+    <button onclick="backPage()">⬅ Kembali</button>
+
+</section>
+
+
+    <script src="script.js"></script>
+
+    <audio id="bgMusic" loop>
+    <source src="valentine-reff.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
